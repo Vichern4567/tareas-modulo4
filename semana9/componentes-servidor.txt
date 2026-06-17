@@ -1,0 +1,19 @@
+Sistema operativo 
+Su funcio es permitir ejecutar aplicaciones,gestionar archivos y controlar
+los procesos del sistema.
+
+Node.js
+Permite ejecutar codigo JavaScript fuera del navegador.
+Se utiliza para crear servidores y aplicacionesw web rapidas y eficientes.
+
+Aplicacion server.js
+Su funcion es definir  como responder a las solicitudes de los usuarios
+y que servicios ofrecer.
+
+Puerto
+Su funcion permite recibir y eniar datos a traves de la red.
+Cada servicio utiliza un numero de puerto para identificar sus conexiones.
+
+Logs
+Son registros de eventos y actividades que ocurren en el servidor.
+Ayudan a monitorear el funcionamiento, detectar errores y realizar auditorias de seguridad.

@@ -1,0 +1,9 @@
+Cuando ejecuto (node server.js)
+le indico a node.js que ejecute el archivo server.js que en este caso seria para iniciar mi servidor web.
+
+el mensaje que aparece en la terminal es
+(servidor ejecutandose en puerto 3000)
+
+lo que sucede cuando visito la ruta /estado
+me redirecciona a la misma pagina web con este mensaje
+ {"estado":"Servidor funcionando","servicio":"API comunitaria"}
