@@ -1,0 +1,13 @@
+cuando escribi (uname -a) me puso debajo
+Linux codespaces-e73675 6.8.0-1052-azure #58~22.04.1-Ubuntu SMP Thu Mar 26 05:02:21 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+esto es la informacion detallada sobre el sistema operativo en el que estoy trabajando.
+
+cuando escribi (whoami) me puso debajo
+codespace
+al ejecutar este comando el sistema me muestra el nombre del usuario con el que eh iniciado sesion en el entorno
+en este caso (codespace)
+
+toda esta informacion es util cuando se administra un servidor porque permite identificar el sistema operativo,
+la version instalada, la arquitectura y otros detalles importantes. Esto ayda a realizar configuraciones correctas,
+solucionar problemas y verificar la compatibilidad de programas y servicios. Ademas, facilita el mantenimiento y la seguridad del
+servidor.
